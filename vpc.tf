@@ -32,7 +32,7 @@ resource "aws_route_table" "servidores" {
     gateway_id = aws_internet_gateway.servidores.id
   }
   tags = {
-    Name = "default route to servidores"
+    Name = "route table to servidores"
   }
 }
 
